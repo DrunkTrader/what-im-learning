@@ -29,8 +29,20 @@ Develop Trading Strategies : https://www.youtube.com/watch?v=NLBXgSmRBgU
 
 Order Flow : https://www.youtube.com/watch?v=wfjvphj1-LU
 
-## Some things to take care (PROJECTS) 
+# Things to take care by 21st December (revision and all)
+- OS (https://hritikaa9.medium.com/operating-system-notes-for-interviews-complete-beginner-to-advanced-guide-15030956897f)
+- DBMS
+- OOPS
+- React Basics
+- FastAPI
+- Linux
+- Projects
+- Modern CPP
+- Interview Prep
 
+# DONE
+
+## Some things to take care (PROJECTS) 
 StemKit (Music to STEMS) : https://github.com/danielravina/stemkit
 
 LimitOrderBook (C++) : https://github.com/rohitbattula/LimitOrderBook
